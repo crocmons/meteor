@@ -18,9 +18,9 @@
     "@meteorjs/meteor-theme-hexo": "2.0.7"
   },
   "scripts": {
-    "build": "chexo @meteorjs/meteor-hexo-config -- generate",
+    "build": "node init && chexo @meteorjs/meteor-hexo-config -- generate",
     "clean": "hexo clean",
     "test": "npm run clean; npm run build",
-    "start": "npm run build && chexo @meteorjs/meteor-hexo-config -- server"
+    "start": "node init && npm run build && chexo @meteorjs/meteor-hexo-config -- server"
   }
 }

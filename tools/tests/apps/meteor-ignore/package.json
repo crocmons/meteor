@@ -2,7 +2,7 @@
   "name": "meteor-ignore",
   "private": true,
   "scripts": {
-    "start": "meteor run"
+    "start": "node init && meteor run"
   },
   "dependencies": {
     "@babel/runtime": "^7.15.3",

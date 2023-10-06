@@ -2,7 +2,7 @@
   "name": "escmascript-regression",
   "private": true,
   "scripts": {
-    "start": "meteor run",
+    "start": "node init && meteor run",
     "test": "meteor test --driver-package meteortesting:mocha",
     "test-app": "TEST_WATCH=1 meteor test --full-app --driver-package meteortesting:mocha --exclude-archs web.browser"
   },

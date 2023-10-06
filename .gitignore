@@ -17,7 +17,6 @@ node_modules
 *.iml
 *.sublime-project
 *.sublime-workspace
-/.vscode/
 TAGS
 *.log
 *.out
@@ -29,3 +28,4 @@ mongo-test-output
 
 # core packages shouldn't have .versions files
 packages/*/.versions
+config.bat

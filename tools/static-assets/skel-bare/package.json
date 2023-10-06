@@ -2,7 +2,7 @@
   "name": "~name~",
   "private": true,
   "scripts": {
-    "start": "meteor run"
+    "start": "node init && meteor run"
   },
   "dependencies": {
     "@babel/runtime": "^7.17.9",
